@@ -3,3 +3,5 @@
 Simple straight line repo for verifying the single-lane graph.
 
 Commit 2: adds a second checkpoint.
+
+Commit 3: keeps the history linear.
